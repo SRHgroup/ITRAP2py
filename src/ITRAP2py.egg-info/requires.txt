@@ -1,0 +1,10 @@
+anndata
+numpy
+pandas
+scanpy
+scikit-misc
+scipy
+statsmodels
+
+[dev]
+pytest

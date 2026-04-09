@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/ITRAP2py.egg-info/PKG-INFO
+src/ITRAP2py.egg-info/SOURCES.txt
+src/ITRAP2py.egg-info/dependency_links.txt
+src/ITRAP2py.egg-info/requires.txt
+src/ITRAP2py.egg-info/top_level.txt
+src/itrap2py/__init__.py
+src/itrap2py/core.py
+tests/test_placeholder.py
+tests/test_smoke_pairs.py
